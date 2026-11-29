@@ -8,7 +8,7 @@ private; this repo holds what's published from it.
 
 ## iOS
 
-Live SwiftUI previews, playgrounds, building to an iPhone with xtool (no Xcode needed), and help with signing and App Store uploads. [All iOS tutorials →](https://anil291987.github.io/sutra-beta/ios.html)
+Live SwiftUI previews on the Simulator, playgrounds, building to an iPhone with your installed Xcode, an Xcode-style project editor, and help with signing and App Store uploads. [All iOS tutorials →](https://anil291987.github.io/sutra-beta/ios.html)
 
 <table>
   <tr>
@@ -16,7 +16,7 @@ Live SwiftUI previews, playgrounds, building to an iPhone with xtool (no Xcode n
     <td width="50%" valign="top"><a href="https://anil291987.github.io/sutra-beta/ios.html#swift-playground"><img src="media/swift-playground.png" alt="Swift playgrounds"></a><br><b><a href="https://anil291987.github.io/sutra-beta/ios.html#swift-playground">Swift playgrounds</a></b><br><sub>Xcode-compatible .playground files, with each line's value beside it and print() output in a console.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://anil291987.github.io/sutra-beta/ios.html#xtool-devices"><img src="media/xtool-devices.png" alt="Run on iPhone with xtool"></a><br><b><a href="https://anil291987.github.io/sutra-beta/ios.html#xtool-devices">Run on iPhone with xtool</a></b><br><sub>Build, sign and install SwiftPM apps on a connected iPhone with xtool, on macOS, Linux or Windows (WSL). A free Apple ID works.</sub></td>
+    <td width="50%" valign="top"><a href="https://anil291987.github.io/sutra-beta/ios.html#xtool-devices"><img src="media/xtool-devices.png" alt="Run on an iPhone"></a><br><b><a href="https://anil291987.github.io/sutra-beta/ios.html#xtool-devices">Run on an iPhone</a></b><br><sub>Build, sign and install Xcode projects and SwiftPM apps on a connected iPhone with your installed Xcode. A free Apple ID works. On Linux and Windows (WSL), SwiftPM apps run with xtool.</sub></td>
     <td width="50%" valign="top"><a href="https://anil291987.github.io/sutra-beta/ios.html#signing-doctor"><img src="media/signing-doctor.png" alt="Signing Doctor"></a><br><b><a href="https://anil291987.github.io/sutra-beta/ios.html#signing-doctor">Signing Doctor</a></b><br><sub>When an iPhone run fails to sign, install or launch, Sutra says why in plain words and offers the fix.</sub></td>
   </tr>
   <tr>
@@ -25,6 +25,10 @@ Live SwiftUI previews, playgrounds, building to an iPhone with xtool (no Xcode n
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://anil291987.github.io/sutra-beta/ios.html#xcode-signing"><img src="media/xcode-signing.png" alt="Signing for Xcode projects"></a><br><b><a href="https://anil291987.github.io/sutra-beta/ios.html#xcode-signing">Signing for Xcode projects</a></b><br><sub>Check an Xcode project's signing for iPhone builds and archives: teams, profiles, certificates and entitlements.</sub></td>
+    <td width="50%" valign="top"><a href="https://anil291987.github.io/sutra-beta/ios.html#swiftui-health"><img src="media/swiftui-health.png" alt="SwiftUI Health"></a><br><b><a href="https://anil291987.github.io/sutra-beta/ios.html#swiftui-health">SwiftUI Health</a></b><br><sub>Check a SwiftUI file as you type, apply quick fixes or have AI fix issues, and compare its score between preview builds.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://anil291987.github.io/sutra-beta/ios.html#xcode-project-editor"><img src="media/xcode-project-editor.png" alt="Xcode project editor"></a><br><b><a href="https://anil291987.github.io/sutra-beta/ios.html#xcode-project-editor">Xcode project editor</a></b><br><sub>Edit an Xcode project's targets without Xcode: General, Signing &amp; Capabilities, Info, Build Settings and Build Phases.</sub></td>
   </tr>
 </table>
 

@@ -16,10 +16,10 @@
 <header class="hero small">
   <p class="eyebrow">Swift and SwiftUI</p>
   <h1>iOS</h1>
-  <p>Live SwiftUI previews, playgrounds, building to an iPhone with xtool (no Xcode needed), and help with signing and App Store uploads.</p>
+  <p>Live SwiftUI previews on the Simulator, playgrounds, building to an iPhone with your installed Xcode, an Xcode-style project editor, and help with signing and App Store uploads.</p>
 </header>
 <div class="layout">
-  <aside class="toc" aria-label="On this page"><ol><li><a href="#swiftui-preview">SwiftUI live preview</a></li><li><a href="#swift-playground">Swift playgrounds</a></li><li><a href="#xtool-devices">Run on iPhone with xtool</a></li><li><a href="#signing-doctor">Signing Doctor</a></li><li><a href="#app-store-check">App Store readiness</a></li><li><a href="#xcode-debugging">Debug Xcode projects</a></li><li><a href="#xcode-signing">Signing for Xcode projects</a></li></ol></aside>
+  <aside class="toc" aria-label="On this page"><ol><li><a href="#swiftui-preview">SwiftUI live preview</a></li><li><a href="#swift-playground">Swift playgrounds</a></li><li><a href="#xtool-devices">Run on an iPhone</a></li><li><a href="#signing-doctor">Signing Doctor</a></li><li><a href="#app-store-check">App Store readiness</a></li><li><a href="#xcode-debugging">Debug Xcode projects</a></li><li><a href="#xcode-signing">Signing for Xcode projects</a></li><li><a href="#swiftui-health">SwiftUI Health</a></li><li><a href="#xcode-project-editor">Xcode project editor</a></li></ol></aside>
   <div class="features">
     <article class="feature" id="swiftui-preview">
       <h2><a href="#swiftui-preview">SwiftUI live preview</a></h2>
@@ -31,7 +31,7 @@
   </video>
 </figure>
       <h3>Try it</h3>
-      <ol class="steps"><li>Open a SwiftUI file and press Preview in the editor's toolbar.</li><li>Pick the view and the device at the top of the pane; Real (macOS) renders it with the real SwiftUI.</li><li>Click an element in the preview: its code is selected in the editor.</li><li>Describe a change in the box under the preview. The edit opens as a diff with before and after renders.</li></ol>
+      <ol class="steps"><li>Open a SwiftUI file and press Preview in the editor's toolbar.</li><li>Pick the view (your #Preview blocks come first) and the device at the top of the pane.</li><li>Simulator, the default on a Mac, compiles the view with your Xcode and shows it from your default iOS Simulator; press Live to tap and scroll it there. Sketch is instant.</li><li>In Sketch, the grid button shows the view in several environments at once: light and dark, both orientations, right-to-left.</li><li>Click an element in the preview: its code is selected in the editor.</li><li>Describe a change in the box under the preview. The edit opens as a diff with before and after renders.</li></ol>
     </article>
     <article class="feature" id="swift-playground">
       <h2><a href="#swift-playground">Swift playgrounds</a></h2>
@@ -46,16 +46,16 @@
       <ol class="steps"><li>Open a .playground (or File › New Swift Playground).</li><li>It runs as you type; hover a value to see every time a loop produced it.</li><li>Compile errors show on their line; pages that import UIKit run in the iOS Simulator.</li></ol>
     </article>
     <article class="feature" id="xtool-devices">
-      <h2><a href="#xtool-devices">Run on iPhone with xtool</a></h2>
-      <p class="summary">Build, sign and install SwiftPM apps on a connected iPhone with xtool, on macOS, Linux or Windows (WSL). A free Apple ID works.</p>
+      <h2><a href="#xtool-devices">Run on an iPhone</a></h2>
+      <p class="summary">Build, sign and install Xcode projects and SwiftPM apps on a connected iPhone with your installed Xcode. A free Apple ID works. On Linux and Windows (WSL), SwiftPM apps run with xtool.</p>
       <figure class="video">
-  <video controls muted playsinline preload="none" poster="media/xtool-devices.png" aria-label="Run on iPhone with xtool demo">
+  <video controls muted playsinline preload="none" poster="media/xtool-devices.png" aria-label="Run on an iPhone demo">
     <source src="media/xtool-devices.webm" type="video/webm">
-    <a href="media/xtool-devices.webm">Download the Run on iPhone with xtool video</a>
+    <a href="media/xtool-devices.webm">Download the Run on an iPhone video</a>
   </video>
 </figure>
       <h3>Try it</h3>
-      <ol class="steps"><li>Open Devices &amp; Tools: connect an iPhone, sign in to your Apple account, and install the Darwin SDK.</li><li>The Signing card shows your team, whether it's a free account, and how long the app's profile has left.</li><li>Press Run: Sutra builds, signs and installs the app on the iPhone.</li></ol>
+      <ol class="steps"><li>Add your Apple ID in Xcode › Settings › Accounts (Tools › Open Xcode), and connect the iPhone.</li><li>Pick the iPhone in Devices &amp; Tools. The Signing card shows each target's team, signing style and profile.</li><li>Press Run: Sutra builds with automatic signing, then installs and launches the app with devicectl.</li><li>A SwiftPM app with xtool.yml gets a generated Xcode project in .build-ide/xcode, so it builds the same way.</li></ol>
     </article>
     <article class="feature" id="signing-doctor">
       <h2><a href="#signing-doctor">Signing Doctor</a></h2>
@@ -67,7 +67,7 @@
   </video>
 </figure>
       <h3>Try it</h3>
-      <ol class="steps"><li>Run the app. If it fails on signing, a report opens above the Output.</li><li>Each finding explains the problem, lists the steps, and shows the output line it's based on.</li><li>Press its button to fix it: sign in, run again, or open the right file.</li><li>Tools › Check iOS Signing checks the project at any time.</li></ol>
+      <ol class="steps"><li>Run the app. If it fails on signing, a report opens above the Output.</li><li>Each finding explains the problem, lists the steps, and shows the output line it's based on.</li><li>Press its button to fix it: open Xcode, run again, or open the right file.</li><li>Tools › Check iOS Signing checks the project at any time.</li></ol>
     </article>
     <article class="feature" id="app-store-check">
       <h2><a href="#app-store-check">App Store readiness</a></h2>
@@ -104,6 +104,30 @@
 </figure>
       <h3>Try it</h3>
       <ol class="steps"><li>Open Devices &amp; Tools: the Signing card lists each app target's team, signing style and profile.</li><li>Check Signing finds what would fail, from free-team limits to expired certificates.</li></ol>
+    </article>
+    <article class="feature" id="swiftui-health">
+      <h2><a href="#swiftui-health">SwiftUI Health</a></h2>
+      <p class="summary">Check a SwiftUI file as you type, apply quick fixes or have AI fix issues, and compare its score between preview builds.</p>
+      <figure class="video">
+  <video controls muted playsinline preload="none" poster="media/swiftui-health.png" aria-label="SwiftUI Health demo">
+    <source src="media/swiftui-health.webm" type="video/webm">
+    <a href="media/swiftui-health.webm">Download the SwiftUI Health video</a>
+  </video>
+</figure>
+      <h3>Try it</h3>
+      <ol class="steps"><li>Open a SwiftUI file and press the code health button in the preview's toolbar: the SwiftUI Health tab opens in the bottom panel.</li><li>Click an issue to go to its line; apply its quick fix, or Fix with AI for a diff to review.</li><li>Builds lists the file's score at each preview build: compare two to see what was fixed and what's new.</li></ol>
+    </article>
+    <article class="feature" id="xcode-project-editor">
+      <h2><a href="#xcode-project-editor">Xcode project editor</a></h2>
+      <p class="summary">Edit an Xcode project's targets without Xcode: General, Signing &amp; Capabilities, Info, Build Settings and Build Phases.</p>
+      <figure class="video">
+  <video controls muted playsinline preload="none" poster="media/xcode-project-editor.png" aria-label="Xcode project editor demo">
+    <source src="media/xcode-project-editor.webm" type="video/webm">
+    <a href="media/xcode-project-editor.webm">Download the Xcode project editor video</a>
+  </video>
+</figure>
+      <h3>Try it</h3>
+      <ol class="steps"><li>Open the .xcodeproj in the explorer: the project editor opens in place of the text.</li><li>Build Settings works like Xcode's: Basic, Customized or All, Combined or Levels, with inherited values resolved.</li><li>Edit the Info.plist as a tree, then press ⌘S to save the project.</li></ol>
     </article>
   </div>
 </div>
